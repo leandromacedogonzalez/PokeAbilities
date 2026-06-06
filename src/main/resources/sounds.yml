@@ -1,0 +1,302 @@
+# PokeAbilities Sound Configuration
+# Configure sounds for abilities, GUI, and crates
+
+abilities:
+  Switcher:
+    activate-sound:
+      sound: ENTITY_ENDERMAN_TELEPORT
+      volume: 1.0
+      pitch: 1.0
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_ENDERMAN_HURT
+      volume: 0.8
+      pitch: 0.8
+  WebTrap:
+    activate-sound:
+      sound: BLOCK_WEB_PLACE
+      volume: 0.8
+      pitch: 1.0
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: BLOCK_WEB_BREAK
+      volume: 0.6
+      pitch: 0.7
+  TimeMachine:
+    activate-sound:
+      sound: BLOCK_BEACON_ACTIVATE
+      volume: 1.0
+      pitch: 1.0
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: BLOCK_BEACON_DEACTIVATE
+      volume: 0.8
+      pitch: 0.6
+  Trapper:
+    activate-sound:
+      sound: BLOCK_TRIPWIRE_CLICK_ON
+      volume: 0.8
+      pitch: 1.0
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: BLOCK_TRIPWIRE_CLICK_OFF
+      volume: 0.6
+      pitch: 0.7
+  AntiBuild:
+    activate-sound:
+      sound: BLOCK_GLASS_BREAK
+      volume: 1.0
+      pitch: 0.8
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: BLOCK_GLASS_BREAK
+      volume: 0.6
+      pitch: 0.5
+  Freeze:
+    activate-sound:
+      sound: BLOCK_GLASS_BREAK
+      volume: 0.8
+      pitch: 1.2
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: BLOCK_GLASS_BREAK
+      volume: 0.6
+      pitch: 0.6
+  Rocket:
+    activate-sound:
+      sound: ENTITY_FIREWORK_ROCKET_LAUNCH
+      volume: 1.0
+      pitch: 0.8
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_FIREWORK_ROCKET_BLAST
+      volume: 0.6
+      pitch: 0.5
+  ExplosiveEgg:
+    activate-sound:
+      sound: ENTITY_GENERIC_EXPLODE
+      volume: 1.0
+      pitch: 1.0
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_ITEM_BREAK
+      volume: 0.6
+      pitch: 0.7
+  PoisonBomb:
+    activate-sound:
+      sound: ENTITY_WITCH_DRINK
+      volume: 0.8
+      pitch: 0.9
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_WITCH_HURT
+      volume: 0.6
+      pitch: 0.7
+  LightningStrike:
+    activate-sound:
+      sound: ENTITY_LIGHTNING_BOLT_THUNDER
+      volume: 1.5
+      pitch: 0.8
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_LIGHTNING_BOLT_IMPACT
+      volume: 0.8
+      pitch: 0.5
+  BlackHole:
+    activate-sound:
+      sound: ENTITY_WITHER_SPAWN
+      volume: 1.5
+      pitch: 0.6
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_WITHER_HURT
+      volume: 0.8
+      pitch: 0.5
+  Dash:
+    activate-sound:
+      sound: ENTITY_BREEZE_DASH
+      volume: 1.0
+      pitch: 1.0
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_BREEZE_CHARGE
+      volume: 0.6
+      pitch: 0.7
+  TeleportWand:
+    activate-sound:
+      sound: ENTITY_ENDERMAN_TELEPORT
+      volume: 1.0
+      pitch: 1.2
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_ENDERMAN_HURT
+      volume: 0.6
+      pitch: 0.7
+  Pokeball:
+    activate-sound:
+      sound: ENTITY_SNOWBALL_THROW
+      volume: 0.8
+      pitch: 1.0
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_ITEM_BREAK
+      volume: 0.6
+      pitch: 0.7
+  PikachuShock:
+    activate-sound:
+      sound: ENTITY_LIGHTNING_BOLT_IMPACT
+      volume: 1.2
+      pitch: 1.5
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_LIGHTNING_BOLT_IMPACT
+      volume: 0.6
+      pitch: 0.5
+  CharizardFlame:
+    activate-sound:
+      sound: ENTITY_BLAZE_SHOOT
+      volume: 1.0
+      pitch: 0.7
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_BLAZE_HURT
+      volume: 0.6
+      pitch: 0.7
+  GengarCurse:
+    activate-sound:
+      sound: ENTITY_WANDERING_TRADER_DRINK_POTION
+      volume: 1.0
+      pitch: 0.6
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_WANDERING_TRADER_HURT
+      volume: 0.6
+      pitch: 0.7
+  LucarioAura:
+    activate-sound:
+      sound: ENTITY_PLAYER_LEVELUP
+      volume: 1.2
+      pitch: 1.0
+    cooldown-end-sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.5
+    fail-sound:
+      sound: ENTITY_PLAYER_HURT
+      volume: 0.6
+      pitch: 0.7
+
+gui:
+  click-sound:
+    sound: UI_BUTTON_CLICK
+    volume: 0.5
+    pitch: 1.0
+  open-sound:
+    sound: BLOCK_CHEST_OPEN
+    volume: 0.6
+    pitch: 0.9
+  close-sound:
+    sound: BLOCK_CHEST_CLOSE
+    volume: 0.6
+    pitch: 0.7
+  buy-sound:
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    volume: 0.7
+    pitch: 1.2
+  sell-sound:
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    volume: 0.7
+    pitch: 0.8
+  error-sound:
+    sound: BLOCK_NOTE_BLOCK_BASS
+    volume: 0.6
+    pitch: 0.5
+  page-change-sound:
+    sound: UI_BUTTON_CLICK
+    volume: 0.4
+    pitch: 1.2
+  equip-sound:
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 0.6
+    pitch: 1.3
+  unequip-sound:
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 0.6
+    pitch: 0.8
+
+crates:
+  open-sound:
+    sound: BLOCK_CHEST_OPEN
+    volume: 0.8
+    pitch: 1.0
+  rolling-sound:
+    sound: BLOCK_NOTE_BLOCK_BELL
+    volume: 0.5
+    pitch: 0.8
+  win-sound:
+    sound: ENTITY_FIREWORK_ROCKET_TWINKLE
+    volume: 1.2
+    pitch: 1.5
+  lose-sound:
+    sound: BLOCK_NOTE_BLOCK_BASS
+    volume: 0.6
+    pitch: 0.5
+  rare-win-sound:
+    sound: ENTITY_LIGHTNING_BOLT_THUNDER
+    volume: 1.5
+    pitch: 0.8
+  broadcast-sound:
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 1.0
+    pitch: 1.0

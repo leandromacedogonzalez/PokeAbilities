@@ -1,0 +1,439 @@
+# PokeAbilities Crate Configuration
+# Defines crate types and their loot tables
+
+crate-types:
+  common:
+    display-name: "<gray>Common Crate</gray>"
+    slot: 10
+    material: CHEST
+    custom-model-data: 2001
+    price: 500.0
+    keys:
+      give-on-first-join: 1
+      max-keys: 64
+      material: TRIPWIRE_HOOK
+      custom-model-data: 3001
+      name: "<gray>Common Crate Key</gray>"
+      lore:
+        - "<gray>Used to open a Common Crate</gray>"
+    preview:
+      enabled: true
+      title: "<gray>Common Crate Preview</gray>"
+      size: 27
+    animation:
+      type: FIREWORK
+      firework-color: WHITE
+      firework-fade: GRAY
+      gui-animation: SPIN
+      gui-glass-color: GRAY
+      duration-ticks: 60
+    sound:
+      open-sound: BLOCK_CHEST_OPEN
+      open-volume: 0.8
+      open-pitch: 1.0
+      win-sound: ENTITY_PLAYER_LEVELUP
+      win-volume: 1.0
+      win-pitch: 1.0
+    broadcast:
+      enabled: false
+      permission: pokeabilities.broadcast.common
+    items:
+      - material: FEATHER
+        amount: 1
+        name: "<white>Dash</white>"
+        lore:
+          - "<gray>Common ability</gray>"
+        ability: Dash
+        weight: 30.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: ARROW
+        amount: 1
+        name: "<white>XP Boost</white>"
+        lore:
+          - "<gray>Grants 500 XP</gray>"
+        xp: 500
+        weight: 25.0
+        min-amount: 1
+        max-amount: 3
+        commands: []
+      - material: GOLD_INGOT
+        amount: 1
+        name: "<gold>Gold Reward</gold>"
+        lore:
+          - "<gray>Grants $100</gray>"
+        money: 100.0
+        weight: 25.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: IRON_INGOT
+        amount: 16
+        name: "<white>Iron Ingots</white>"
+        lore:
+          - "<gray>A stack of iron ingots</gray>"
+        weight: 20.0
+        min-amount: 1
+        max-amount: 1
+        commands:
+          - "give {player} iron_ingot 16"
+
+  rare:
+    display-name: "<blue>Rare Crate</blue>"
+    slot: 12
+    material: CHEST
+    custom-model-data: 2002
+    price: 1500.0
+    keys:
+      give-on-first-join: 0
+      max-keys: 64
+      material: TRIPWIRE_HOOK
+      custom-model-data: 3002
+      name: "<blue>Rare Crate Key</blue>"
+      lore:
+        - "<gray>Used to open a Rare Crate</gray>"
+    preview:
+      enabled: true
+      title: "<blue>Rare Crate Preview</blue>"
+      size: 27
+    animation:
+      type: FIREWORK
+      firework-color: BLUE
+      firework-fade: LIGHT_BLUE
+      gui-animation: SPIN
+      gui-glass-color: BLUE
+      duration-ticks: 80
+    sound:
+      open-sound: BLOCK_CHEST_OPEN
+      open-volume: 0.8
+      open-pitch: 1.0
+      win-sound: ENTITY_PLAYER_LEVELUP
+      win-volume: 1.0
+      win-pitch: 1.2
+    broadcast:
+      enabled: false
+      permission: pokeabilities.broadcast.rare
+    items:
+      - material: COBWEB
+        amount: 1
+        name: "<aqua>Web Trap</aqua>"
+        lore:
+          - "<gray>Uncommon ability</gray>"
+        ability: WebTrap
+        weight: 20.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: TRIPWIRE_HOOK
+        amount: 1
+        name: "<aqua>Trapper</aqua>"
+        lore:
+          - "<gray>Uncommon ability</gray>"
+        ability: Trapper
+        weight: 20.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: FIREWORK_ROCKET
+        amount: 1
+        name: "<aqua>Rocket</aqua>"
+        lore:
+          - "<gray>Uncommon ability</gray>"
+        ability: Rocket
+        weight: 20.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: EGG
+        amount: 1
+        name: "<aqua>Explosive Egg</aqua>"
+        lore:
+          - "<gray>Uncommon ability</gray>"
+        ability: ExplosiveEgg
+        weight: 15.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: LIME_DYE
+        amount: 1
+        name: "<aqua>Poison Bomb</aqua>"
+        lore:
+          - "<gray>Uncommon ability</gray>"
+        ability: PoisonBomb
+        weight: 15.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: DIAMOND
+        amount: 1
+        name: "<gold>Diamond Reward</gold>"
+        lore:
+          - "<gray>Grants $500</gray>"
+        money: 500.0
+        weight: 10.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+
+  epic:
+    display-name: "<dark_purple>Epic Crate</dark_purple>"
+    slot: 14
+    material: CHEST
+    custom-model-data: 2003
+    price: 5000.0
+    keys:
+      give-on-first-join: 0
+      max-keys: 32
+      material: TRIPWIRE_HOOK
+      custom-model-data: 3003
+      name: "<dark_purple>Epic Crate Key</dark_purple>"
+      lore:
+        - "<gray>Used to open an Epic Crate</gray>"
+    preview:
+      enabled: true
+      title: "<dark_purple>Epic Crate Preview</dark_purple>"
+      size: 27
+    animation:
+      type: FIREWORK
+      firework-color: PURPLE
+      firework-fade: MAGENTA
+      gui-animation: SPIN
+      gui-glass-color: PURPLE
+      duration-ticks: 100
+    sound:
+      open-sound: BLOCK_ENDER_CHEST_OPEN
+      open-volume: 0.8
+      open-pitch: 1.0
+      win-sound: ENTITY_WITHER_SPAWN
+      win-volume: 1.0
+      win-pitch: 0.8
+    broadcast:
+      enabled: true
+      permission: pokeabilities.broadcast.epic
+    items:
+      - material: ENDER_PEARL
+        amount: 1
+        name: "<gold>Switcher</gold>"
+        lore:
+          - "<gray>Rare ability</gray>"
+        ability: Switcher
+        weight: 15.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: BARRIER
+        amount: 1
+        name: "<gold>Anti Build</gold>"
+        lore:
+          - "<gray>Rare ability</gray>"
+        ability: AntiBuild
+        weight: 15.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: ICE
+        amount: 1
+        name: "<gold>Freeze</gold>"
+        lore:
+          - "<gray>Rare ability</gray>"
+        ability: Freeze
+        weight: 15.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: BLAZE_ROD
+        amount: 1
+        name: "<gold>Teleport Wand</gold>"
+        lore:
+          - "<gray>Rare ability</gray>"
+        ability: TeleportWand
+        weight: 15.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: CLOCK
+        amount: 1
+        name: "<dark_purple>Time Machine</dark_purple>"
+        lore:
+          - "<gray>Epic ability</gray>"
+        ability: TimeMachine
+        weight: 10.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: BLAZE_ROD
+        amount: 1
+        name: "<dark_purple>Lightning Strike</dark_purple>"
+        lore:
+          - "<gray>Epic ability</gray>"
+        ability: LightningStrike
+        weight: 10.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: SNOWBALL
+        amount: 1
+        name: "<dark_purple>Pokeball</dark_purple>"
+        lore:
+          - "<gray>Epic ability</gray>"
+        ability: Pokeball
+        weight: 10.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: YELLOW_DYE
+        amount: 1
+        name: "<dark_purple>Pikachu Shock</dark_purple>"
+        lore:
+          - "<gray>Epic ability</gray>"
+        ability: PikachuShock
+        weight: 10.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+
+  legendary:
+    display-name: "<gold>Legendary Crate</gold>"
+    slot: 16
+    material: ENDER_CHEST
+    custom-model-data: 2004
+    price: 15000.0
+    keys:
+      give-on-first-join: 0
+      max-keys: 16
+      material: TRIPWIRE_HOOK
+      custom-model-data: 3004
+      name: "<gold>Legendary Crate Key</gold>"
+      lore:
+        - "<gray>Used to open a Legendary Crate</gray>"
+    preview:
+      enabled: true
+      title: "<gold>Legendary Crate Preview</gold>"
+      size: 27
+    animation:
+      type: FIREWORK
+      firework-color: GOLD
+      firework-fade: YELLOW
+      gui-animation: SPIN
+      gui-glass-color: ORANGE
+      duration-ticks: 120
+    sound:
+      open-sound: BLOCK_ENDER_CHEST_OPEN
+      open-volume: 0.8
+      open-pitch: 1.2
+      win-sound: ENTITY_LIGHTNING_BOLT_THUNDER
+      win-volume: 1.0
+      win-pitch: 0.6
+    broadcast:
+      enabled: true
+      permission: pokeabilities.broadcast.legendary
+    items:
+      - material: NETHER_STAR
+        amount: 1
+        name: "<gold>Black Hole</gold>"
+        lore:
+          - "<gold>Legendary ability</gold>"
+        ability: BlackHole
+        weight: 15.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: BLAZE_POWDER
+        amount: 1
+        name: "<gold>Charizard Flame</gold>"
+        lore:
+          - "<gold>Legendary ability</gold>"
+        ability: CharizardFlame
+        weight: 15.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: PURPLE_DYE
+        amount: 1
+        name: "<gold>Gengar Curse</gold>"
+        lore:
+          - "<gold>Legendary ability</gold>"
+        ability: GengarCurse
+        weight: 15.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+
+  pokemon:
+    display-name: "<gradient:#FF6B35:#FFD700>Pokemon Crate</gradient>"
+    slot: 18
+    material: ENDER_CHEST
+    custom-model-data: 2005
+    price: 25000.0
+    keys:
+      give-on-first-join: 0
+      max-keys: 16
+      material: TRIPWIRE_HOOK
+      custom-model-data: 3005
+      name: "<gradient:#FF6B35:#FFD700>Pokemon Crate Key</gradient>"
+      lore:
+        - "<gray>Used to open a Pokemon Crate</gray>"
+    preview:
+      enabled: true
+      title: "<gradient:#FF6B35:#FFD700>Pokemon Crate Preview</gradient>"
+      size: 27
+    animation:
+      type: FIREWORK
+      firework-color: YELLOW
+      firework-fade: ORANGE
+      gui-animation: SPIN
+      gui-glass-color: YELLOW
+      duration-ticks: 140
+    sound:
+      open-sound: BLOCK_ENDER_CHEST_OPEN
+      open-volume: 0.8
+      open-pitch: 1.4
+      win-sound: ENTITY_PLAYER_LEVELUP
+      win-volume: 1.5
+      win-pitch: 1.5
+    broadcast:
+      enabled: true
+      permission: pokeabilities.broadcast.pokemon
+    items:
+      - material: LIGHT_BLUE_DYE
+        amount: 1
+        name: "<gradient:#AA00FF:#FF00FF>Lucario Aura</gradient>"
+        lore:
+          - "<gradient:#AA00FF:#FF00FF>Mythic ability</gradient>"
+        ability: LucarioAura
+        weight: 20.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: NETHER_STAR
+        amount: 1
+        name: "<gradient:#FF6B35:#FFD700>Mystery Ability</gradient>"
+        lore:
+          - "<gray>Random mythical ability</gray>"
+        random-ability: true
+        random-ability-min-rarity: LEGENDARY
+        weight: 30.0
+        min-amount: 1
+        max-amount: 1
+        commands: []
+      - material: DIAMOND_BLOCK
+        amount: 5
+        name: "<gold>Diamond Block Reward</gold>"
+        lore:
+          - "<gray>Grants 5 diamond blocks</gray>"
+        weight: 25.0
+        min-amount: 1
+        max-amount: 1
+        commands:
+          - "give {player} diamond_block 5"
+      - material: EXPERIENCE_BOTTLE
+        amount: 32
+        name: "<green>XP Boost</green>"
+        lore:
+          - "<gray>Grants 5000 XP</gray>"
+        xp: 5000
+        weight: 25.0
+        min-amount: 1
+        max-amount: 3
+        commands: []

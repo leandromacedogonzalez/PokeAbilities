@@ -1,0 +1,250 @@
+abilities:
+  Switcher:
+    enabled: true
+    max-stack: 1
+    rarity: RARE
+    material: ENDER_PEARL
+    oraxen-item: pokeabilities_switcher
+    custom-model-data: 1001
+    cooldown: 10.0
+    activation: RIGHT_CLICK
+    slot: 1
+    range: 25.0
+
+  WebTrap:
+    enabled: true
+    max-stack: 1
+    rarity: UNCOMMON
+    material: COBWEB
+    oraxen-item: pokeabilities_webtrap
+    custom-model-data: 1002
+    cooldown: 15.0
+    activation: RIGHT_CLICK
+    slot: 2
+    radius: 3
+    duration: 100
+
+  TimeMachine:
+    enabled: true
+    max-stack: 1
+    rarity: EPIC
+    material: CLOCK
+    oraxen-item: pokeabilities_timemachine
+    custom-model-data: 1003
+    cooldown: 30.0
+    activation: RIGHT_CLICK
+    slot: 3
+    seconds: 5
+
+  Trapper:
+    enabled: true
+    max-stack: 1
+    rarity: UNCOMMON
+    material: TRIPWIRE_HOOK
+    oraxen-item: pokeabilities_trapper
+    custom-model-data: 1004
+    cooldown: 20.0
+    activation: RIGHT_CLICK
+    slot: 4
+    size: 3
+    block-material: BEDROCK
+    duration: 80
+
+  AntiBuild:
+    enabled: true
+    max-stack: 1
+    rarity: RARE
+    material: BARRIER
+    oraxen-item: pokeabilities_antibuild
+    custom-model-data: 1005
+    cooldown: 25.0
+    activation: RIGHT_CLICK
+    slot: 5
+    duration: 100
+
+  Freeze:
+    enabled: true
+    max-stack: 1
+    rarity: RARE
+    material: ICE
+    oraxen-item: pokeabilities_freeze
+    custom-model-data: 1006
+    cooldown: 20.0
+    activation: RIGHT_CLICK
+    slot: 6
+    duration: 60
+
+  Rocket:
+    enabled: true
+    max-stack: 1
+    rarity: UNCOMMON
+    material: FIREWORK_ROCKET
+    oraxen-item: pokeabilities_rocket
+    custom-model-data: 1007
+    cooldown: 8.0
+    activation: RIGHT_CLICK
+    slot: 7
+    power: 3.0
+    horizontal: 1.0
+
+  ExplosiveEgg:
+    enabled: true
+    max-stack: 1
+    rarity: UNCOMMON
+    material: EGG
+    oraxen-item: pokeabilities_explosiveegg
+    custom-model-data: 1008
+    cooldown: 12.0
+    activation: RIGHT_CLICK
+    slot: 8
+    explosion-power: 3.0
+    block-damage: false
+
+  PoisonBomb:
+    enabled: true
+    max-stack: 1
+    rarity: UNCOMMON
+    material: LIME_DYE
+    oraxen-item: pokeabilities_poisonbomb
+    custom-model-data: 1009
+    cooldown: 18.0
+    activation: RIGHT_CLICK
+    slot: 9
+    radius: 4.0
+    duration: 200
+    amplifier: 1
+
+  LightningStrike:
+    enabled: true
+    max-stack: 1
+    rarity: EPIC
+    material: BLAZE_ROD
+    oraxen-item: pokeabilities_lightningstrike
+    custom-model-data: 1010
+    cooldown: 15.0
+    activation: RIGHT_CLICK
+    slot: 10
+    damage: false
+
+  BlackHole:
+    enabled: true
+    max-stack: 1
+    rarity: LEGENDARY
+    material: NETHER_STAR
+    oraxen-item: pokeabilities_blackhole
+    custom-model-data: 1011
+    cooldown: 60.0
+    activation: RIGHT_CLICK
+    slot: 11
+    radius: 6.0
+    duration: 60
+    strength: 0.5
+
+  Dash:
+    enabled: true
+    max-stack: 1
+    rarity: COMMON
+    material: FEATHER
+    oraxen-item: pokeabilities_dash
+    custom-model-data: 1012
+    cooldown: 5.0
+    activation: SHIFT_RIGHT_CLICK
+    slot: 12
+    power: 2.0
+
+  TeleportWand:
+    enabled: true
+    max-stack: 1
+    rarity: RARE
+    material: BLAZE_ROD
+    oraxen-item: pokeabilities_teleportwand
+    custom-model-data: 1013
+    cooldown: 8.0
+    activation: RIGHT_CLICK
+    slot: 13
+    max-distance: 50.0
+
+  Pokeball:
+    enabled: true
+    max-stack: 1
+    rarity: EPIC
+    material: SNOWBALL
+    oraxen-item: pokeabilities_pokeball
+    custom-model-data: 1014
+    cooldown: 3.0
+    activation: RIGHT_CLICK
+    slot: 14
+    duration: 100
+    radius: 2
+
+  PikachuShock:
+    enabled: true
+    max-stack: 1
+    rarity: EPIC
+    material: YELLOW_DYE
+    oraxen-item: pokeabilities_pikachushock
+    custom-model-data: 1015
+    cooldown: 12.0
+    activation: RIGHT_CLICK
+    slot: 15
+    radius: 5.0
+    damage: 6.0
+    stun-duration: 40
+
+  CharizardFlame:
+    enabled: true
+    max-stack: 1
+    rarity: LEGENDARY
+    material: BLAZE_POWDER
+    oraxen-item: pokeabilities_charizardflame
+    custom-model-data: 1016
+    cooldown: 18.0
+    activation: RIGHT_CLICK
+    slot: 16
+    range: 8.0
+    damage: 4.0
+    fire-duration: 60
+    angle: 30.0
+
+  GengarCurse:
+    enabled: true
+    max-stack: 1
+    rarity: LEGENDARY
+    material: PURPLE_DYE
+    oraxen-item: pokeabilities_gengarcurse
+    custom-model-data: 1017
+    cooldown: 22.0
+    activation: RIGHT_CLICK
+    slot: 17
+    duration: 120
+    weakness-amplifier: 1
+    slowness-amplifier: 1
+    blindness-amplifier: 0
+
+  MewTeleport:
+    enabled: true
+    max-stack: 1
+    rarity: MYTHIC
+    material: MAGENTA_DYE
+    oraxen-item: pokeabilities_mewteleport
+    custom-model-data: 1019
+    cooldown: 20.0
+    activation: SHIFT_RIGHT_CLICK
+    slot: 18
+    radius: 20.0
+    target-mode: false
+
+  LucarioAura:
+    enabled: true
+    max-stack: 1
+    rarity: MYTHIC
+    material: LIGHT_BLUE_DYE
+    oraxen-item: pokeabilities_lucarioaura
+    custom-model-data: 1018
+    cooldown: 35.0
+    activation: RIGHT_CLICK
+    slot: 19
+    duration: 200
+    strength-amplifier: 1
+    speed-amplifier: 1
+    resistance-amplifier: 0

@@ -1,0 +1,242 @@
+# PokeAbilities Particle Configuration
+# Configure particle effects for abilities, GUI, and crates
+
+abilities:
+  Switcher:
+    particle-type: PORTAL
+    count: 30
+    speed: 0.5
+    offset-x: 0.5
+    offset-y: 0.5
+    offset-z: 0.5
+    shape: BURST
+    color: 128,0,128
+  WebTrap:
+    particle-type: ITEM
+    count: 20
+    speed: 0.3
+    offset-x: 0.3
+    offset-y: 0.3
+    offset-z: 0.3
+    shape: SPHERE
+    color: 200,200,200
+    material-data: COBWEB
+  TimeMachine:
+    particle-type: END_ROD
+    count: 40
+    speed: 0.8
+    offset-x: 0.8
+    offset-y: 0.8
+    offset-z: 0.8
+    shape: HELIX
+    color: 255,215,0
+  Trapper:
+    particle-type: SMOKE
+    count: 10
+    speed: 0.2
+    offset-x: 0.3
+    offset-y: 0.3
+    offset-z: 0.3
+    shape: SPHERE
+    color: 139,90,43
+  AntiBuild:
+    particle-type: BARRIER
+    count: 15
+    speed: 0.5
+    offset-x: 0.5
+    offset-y: 0.5
+    offset-z: 0.5
+    shape: RING
+    color: 255,0,0
+  Freeze:
+    particle-type: SNOWFLAKE
+    count: 30
+    speed: 0.4
+    offset-x: 0.5
+    offset-y: 0.5
+    offset-z: 0.5
+    shape: SPHERE
+    color: 173,216,230
+  Rocket:
+    particle-type: FIREWORK
+    count: 50
+    speed: 1.0
+    offset-x: 0.8
+    offset-y: 0.8
+    offset-z: 0.8
+    shape: LINE
+    color: 255,100,0
+  ExplosiveEgg:
+    particle-type: EXPLOSION
+    count: 40
+    speed: 0.8
+    offset-x: 0.6
+    offset-y: 0.6
+    offset-z: 0.6
+    shape: BURST
+    color: 255,165,0
+  PoisonBomb:
+    particle-type: SPELL_MOB
+    count: 35
+    speed: 0.5
+    offset-x: 0.5
+    offset-y: 0.5
+    offset-z: 0.5
+    shape: SPHERE
+    color: 50,205,50
+  LightningStrike:
+    particle-type: ELECTRIC_SPARK
+    count: 25
+    speed: 1.5
+    offset-x: 1.0
+    offset-y: 1.0
+    offset-z: 1.0
+    shape: BURST
+    color: 255,255,0
+  BlackHole:
+    particle-type: SPELL_WITCH
+    count: 60
+    speed: 0.3
+    offset-x: 1.0
+    offset-y: 1.0
+    offset-z: 1.0
+    shape: HELIX
+    color: 20,0,40
+  Dash:
+    particle-type: CLOUD
+    count: 15
+    speed: 0.2
+    offset-x: 0.3
+    offset-y: 0.1
+    offset-z: 0.3
+    shape: LINE
+    color: 255,255,255
+  TeleportWand:
+    particle-type: REVERSE_PORTAL
+    count: 25
+    speed: 0.6
+    offset-x: 0.4
+    offset-y: 0.4
+    offset-z: 0.4
+    shape: BURST
+    color: 75,0,130
+  Pokeball:
+    particle-type: ITEM
+    count: 10
+    speed: 0.2
+    offset-x: 0.2
+    offset-y: 0.2
+    offset-z: 0.2
+    shape: LINE
+    color: 255,0,0
+    material-data: SNOWBALL
+  PikachuShock:
+    particle-type: ELECTRIC_SPARK
+    count: 20
+    speed: 0.8
+    offset-x: 0.5
+    offset-y: 0.5
+    offset-z: 0.5
+    shape: LINE
+    color: 255,255,0
+  CharizardFlame:
+    particle-type: FLAME
+    count: 35
+    speed: 0.6
+    offset-x: 0.5
+    offset-y: 0.5
+    offset-z: 0.5
+    shape: LINE
+    color: 255,69,0
+  GengarCurse:
+    particle-type: SPELL_MOB
+    count: 30
+    speed: 0.4
+    offset-x: 0.6
+    offset-y: 0.6
+    offset-z: 0.6
+    shape: SPHERE
+    color: 75,0,130
+  LucarioAura:
+    particle-type: END_ROD
+    count: 45
+    speed: 0.5
+    offset-x: 0.8
+    offset-y: 0.8
+    offset-z: 0.8
+    shape: SPHERE
+    color: 0,191,255
+
+gui:
+  enabled: true
+  click:
+    type: ELECTRIC_SPARK
+    count: 3
+    speed: 0.1
+    offset-x: 0.1
+    offset-y: 0.1
+    offset-z: 0.1
+  hover:
+    enabled: true
+    type: END_ROD
+    count: 2
+    speed: 0.05
+    offset-x: 0.1
+    offset-y: 0.1
+    offset-z: 0.1
+  background:
+    enabled: false
+    type: REDSTONE
+    count: 1
+    speed: 0.0
+    offset-x: 0.5
+    offset-y: 0.5
+    offset-z: 0.5
+
+crates:
+  enabled: true
+  common:
+    type: SPELL
+    count: 20
+    speed: 0.3
+    offset-x: 0.5
+    offset-y: 0.5
+    offset-z: 0.5
+    shape: SPHERE
+    color: 200,200,200
+  rare:
+    type: SPELL_MOB
+    count: 30
+    speed: 0.4
+    offset-x: 0.5
+    offset-y: 0.5
+    offset-z: 0.5
+    shape: SPHERE
+    color: 0,100,255
+  epic:
+    type: PORTAL
+    count: 40
+    speed: 0.5
+    offset-x: 0.8
+    offset-y: 0.8
+    offset-z: 0.8
+    shape: HELIX
+    color: 128,0,128
+  legendary:
+    type: END_ROD
+    count: 50
+    speed: 0.6
+    offset-x: 1.0
+    offset-y: 1.0
+    offset-z: 1.0
+    shape: HELIX
+    color: 255,215,0
+  pokemon:
+    type: ELECTRIC_SPARK
+    count: 60
+    speed: 0.7
+    offset-x: 1.2
+    offset-y: 1.2
+    offset-z: 1.2
+    shape: HELIX
+    color: 255,107,53

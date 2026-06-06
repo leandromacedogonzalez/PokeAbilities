@@ -1,0 +1,392 @@
+# PokeAbilities Shop Configuration
+# Defines purchasable items in the ability shop
+
+categories:
+  abilities:
+    display-name: "<gradient:#FF6B35:#FFD700>Abilities</gradient>"
+    slot: 19
+    material: ENDER_CHEST
+    items:
+      Dash:
+        material: FEATHER
+        custom-model-data: 1012
+        buy-price: 500.0
+        sell-price: 250.0
+        permission: pokeabilities.buy.dash
+        slot: 10
+        name: "<white>Dash</white>"
+        lore:
+          - "<gray>A swift dashing ability</gray>"
+          - ""
+          - "<gray>Cooldown: 5 seconds</gray>"
+          - "<gray>Rarity: COMMON</gray>"
+          - ""
+          - "<green>Price: $500</green>"
+
+      WebTrap:
+        material: COBWEB
+        custom-model-data: 1002
+        buy-price: 1500.0
+        sell-price: 750.0
+        permission: pokeabilities.buy.webtrap
+        slot: 11
+        name: "<aqua>Web Trap</aqua>"
+        lore:
+          - "<gray>Traps enemies in webs</gray>"
+          - ""
+          - "<gray>Cooldown: 15 seconds</gray>"
+          - "<gray>Rarity: UNCOMMON</gray>"
+          - ""
+          - "<green>Price: $1,500</green>"
+
+      Trapper:
+        material: TRIPWIRE_HOOK
+        custom-model-data: 1004
+        buy-price: 1500.0
+        sell-price: 750.0
+        permission: pokeabilities.buy.trapper
+        slot: 12
+        name: "<aqua>Trapper</aqua>"
+        lore:
+          - "<gray>Sets proximity traps</gray>"
+          - ""
+          - "<gray>Cooldown: 20 seconds</gray>"
+          - "<gray>Rarity: UNCOMMON</gray>"
+          - ""
+          - "<green>Price: $1,500</green>"
+
+      Rocket:
+        material: FIREWORK_ROCKET
+        custom-model-data: 1007
+        buy-price: 1200.0
+        sell-price: 600.0
+        permission: pokeabilities.buy.rocket
+        slot: 13
+        name: "<aqua>Rocket</aqua>"
+        lore:
+          - "<gray>Launches you into the air</gray>"
+          - ""
+          - "<gray>Cooldown: 8 seconds</gray>"
+          - "<gray>Rarity: UNCOMMON</gray>"
+          - ""
+          - "<green>Price: $1,200</green>"
+
+      ExplosiveEgg:
+        material: EGG
+        custom-model-data: 1008
+        buy-price: 1200.0
+        sell-price: 600.0
+        permission: pokeabilities.buy.explosiveegg
+        slot: 14
+        name: "<aqua>Explosive Egg</aqua>"
+        lore:
+          - "<gray>Throw an exploding egg</gray>"
+          - ""
+          - "<gray>Cooldown: 12 seconds</gray>"
+          - "<gray>Rarity: UNCOMMON</gray>"
+          - ""
+          - "<green>Price: $1,200</green>"
+
+      PoisonBomb:
+        material: LIME_DYE
+        custom-model-data: 1009
+        buy-price: 1500.0
+        sell-price: 750.0
+        permission: pokeabilities.buy.poisonbomb
+        slot: 15
+        name: "<aqua>Poison Bomb</aqua>"
+        lore:
+          - "<gray>Creates a poison cloud</gray>"
+          - ""
+          - "<gray>Cooldown: 18 seconds</gray>"
+          - "<gray>Rarity: UNCOMMON</gray>"
+          - ""
+          - "<green>Price: $1,500</green>"
+
+      Switcher:
+        material: ENDER_PEARL
+        custom-model-data: 1001
+        buy-price: 3000.0
+        sell-price: 1500.0
+        permission: pokeabilities.buy.switcher
+        slot: 16
+        name: "<gold>Switcher</gold>"
+        lore:
+          - "<gray>Switch places with your target</gray>"
+          - ""
+          - "<gray>Cooldown: 10 seconds</gray>"
+          - "<gray>Rarity: RARE</gray>"
+          - ""
+          - "<green>Price: $3,000</green>"
+
+      AntiBuild:
+        material: BARRIER
+        custom-model-data: 1005
+        buy-price: 3500.0
+        sell-price: 1750.0
+        permission: pokeabilities.buy.antibuild
+        slot: 19
+        name: "<gold>Anti Build</gold>"
+        lore:
+          - "<gray>Prevents enemies from building</gray>"
+          - ""
+          - "<gray>Cooldown: 25 seconds</gray>"
+          - "<gray>Rarity: RARE</gray>"
+          - ""
+          - "<green>Price: $3,500</green>"
+
+      Freeze:
+        material: ICE
+        custom-model-data: 1006
+        buy-price: 3000.0
+        sell-price: 1500.0
+        permission: pokeabilities.buy.freeze
+        slot: 20
+        name: "<gold>Freeze</gold>"
+        lore:
+          - "<gray>Freezes enemies in place</gray>"
+          - ""
+          - "<gray>Cooldown: 20 seconds</gray>"
+          - "<gray>Rarity: RARE</gray>"
+          - ""
+          - "<green>Price: $3,000</green>"
+
+      TeleportWand:
+        material: BLAZE_ROD
+        custom-model-data: 1013
+        buy-price: 3500.0
+        sell-price: 1750.0
+        permission: pokeabilities.buy.teleportwand
+        slot: 21
+        name: "<gold>Teleport Wand</gold>"
+        lore:
+          - "<gray>Teleport to where you're looking</gray>"
+          - ""
+          - "<gray>Cooldown: 8 seconds</gray>"
+          - "<gray>Rarity: RARE</gray>"
+          - ""
+          - "<green>Price: $3,500</green>"
+
+      TimeMachine:
+        material: CLOCK
+        custom-model-data: 1003
+        buy-price: 7500.0
+        sell-price: 3750.0
+        permission: pokeabilities.buy.timemachine
+        slot: 22
+        name: "<dark_purple>Time Machine</dark_purple>"
+        lore:
+          - "<gray>Return to a saved location</gray>"
+          - ""
+          - "<gray>Cooldown: 30 seconds</gray>"
+          - "<gray>Rarity: EPIC</gray>"
+          - ""
+          - "<green>Price: $7,500</green>"
+
+      LightningStrike:
+        material: BLAZE_ROD
+        custom-model-data: 1010
+        buy-price: 8000.0
+        sell-price: 4000.0
+        permission: pokeabilities.buy.lightningstrike
+        slot: 23
+        name: "<dark_purple>Lightning Strike</dark_purple>"
+        lore:
+          - "<gray>Summon lightning on your target</gray>"
+          - ""
+          - "<gray>Cooldown: 15 seconds</gray>"
+          - "<gray>Rarity: EPIC</gray>"
+          - ""
+          - "<green>Price: $8,000</green>"
+
+      Pokeball:
+        material: SNOWBALL
+        custom-model-data: 1014
+        buy-price: 7500.0
+        sell-price: 3750.0
+        permission: pokeabilities.buy.pokeball
+        slot: 24
+        name: "<dark_purple>Pokeball</dark_purple>"
+        lore:
+          - "<gray>Throw a pokeball to stun enemies</gray>"
+          - ""
+          - "<gray>Cooldown: 3 seconds</gray>"
+          - "<gray>Rarity: EPIC</gray>"
+          - ""
+          - "<green>Price: $7,500</green>"
+
+      PikachuShock:
+        material: YELLOW_DYE
+        custom-model-data: 1015
+        buy-price: 8500.0
+        sell-price: 4250.0
+        permission: pokeabilities.buy.pikachushock
+        slot: 25
+        name: "<dark_purple>Pikachu Shock</dark_purple>"
+        lore:
+          - "<gray>Chain lightning that shocks enemies</gray>"
+          - ""
+          - "<gray>Cooldown: 12 seconds</gray>"
+          - "<gray>Rarity: EPIC</gray>"
+          - ""
+          - "<green>Price: $8,500</green>"
+
+      BlackHole:
+        material: NETHER_STAR
+        custom-model-data: 1011
+        buy-price: 20000.0
+        sell-price: 10000.0
+        permission: pokeabilities.buy.blackhole
+        slot: 28
+        name: "<gold>Black Hole</gold>"
+        lore:
+          - "<gray>Creates a black hole that pulls in enemies</gray>"
+          - ""
+          - "<gray>Cooldown: 60 seconds</gray>"
+          - "<gray>Rarity: LEGENDARY</gray>"
+          - ""
+          - "<green>Price: $20,000</green>"
+
+      CharizardFlame:
+        material: BLAZE_POWDER
+        custom-model-data: 1016
+        buy-price: 22000.0
+        sell-price: 11000.0
+        permission: pokeabilities.buy.charizardflame
+        slot: 29
+        name: "<gold>Charizard Flame</gold>"
+        lore:
+          - "<gray>Breathe fire at your enemies</gray>"
+          - ""
+          - "<gray>Cooldown: 18 seconds</gray>"
+          - "<gray>Rarity: LEGENDARY</gray>"
+          - ""
+          - "<green>Price: $22,000</green>"
+
+      GengarCurse:
+        material: PURPLE_DYE
+        custom-model-data: 1017
+        buy-price: 20000.0
+        sell-price: 10000.0
+        permission: pokeabilities.buy.gengarcurse
+        slot: 30
+        name: "<gold>Gengar Curse</gold>"
+        lore:
+          - "<gray>Curse enemies with debilitating effects</gray>"
+          - ""
+          - "<gray>Cooldown: 22 seconds</gray>"
+          - "<gray>Rarity: LEGENDARY</gray>"
+          - ""
+          - "<green>Price: $20,000</green>"
+
+      LucarioAura:
+        material: LIGHT_BLUE_DYE
+        custom-model-data: 1018
+        buy-price: 50000.0
+        sell-price: 25000.0
+        permission: pokeabilities.buy.lucarioaura
+        slot: 31
+        name: "<gradient:#AA00FF:#FF00FF>Lucario Aura</gradient>"
+        lore:
+          - "<gray>Empower yourself and allies with aura</gray>"
+          - ""
+          - "<gray>Cooldown: 35 seconds</gray>"
+          - "<gray>Rarity: MYTHIC</gray>"
+          - ""
+          - "<green>Price: $50,000</green>"
+
+  crates:
+    display-name: "<gradient:#FF6B35:#FFD700>Crates</gradient>"
+    slot: 22
+    material: TRIPWIRE_HOOK
+    items:
+      common-crate-key:
+        slot: 10
+        material: TRIPWIRE_HOOK
+        custom-model-data: 3001
+        buy-price: 200.0
+        sell-price: 100.0
+        permission: pokeabilities.buy.key.common
+        name: "<gray>Common Crate Key</gray>"
+        lore:
+          - "<gray>A key for the Common Crate</gray>"
+          - ""
+          - "<green>Price: $200</green>"
+      rare-crate-key:
+        slot: 12
+        material: TRIPWIRE_HOOK
+        custom-model-data: 3002
+        buy-price: 600.0
+        sell-price: 300.0
+        permission: pokeabilities.buy.key.rare
+        name: "<blue>Rare Crate Key</blue>"
+        lore:
+          - "<gray>A key for the Rare Crate</gray>"
+          - ""
+          - "<green>Price: $600</green>"
+      epic-crate-key:
+        slot: 14
+        material: TRIPWIRE_HOOK
+        custom-model-data: 3003
+        buy-price: 2500.0
+        sell-price: 1250.0
+        permission: pokeabilities.buy.key.epic
+        name: "<dark_purple>Epic Crate Key</dark_purple>"
+        lore:
+          - "<gray>A key for the Epic Crate</gray>"
+          - ""
+          - "<green>Price: $2,500</green>"
+      legendary-crate-key:
+        slot: 16
+        material: TRIPWIRE_HOOK
+        custom-model-data: 3004
+        buy-price: 7500.0
+        sell-price: 3750.0
+        permission: pokeabilities.buy.key.legendary
+        name: "<gold>Legendary Crate Key</gold>"
+        lore:
+          - "<gray>A key for the Legendary Crate</gray>"
+          - ""
+          - "<green>Price: $7,500</green>"
+
+  special:
+    display-name: "<gradient:#AA00FF:#FF00FF>Special Items</gradient>"
+    slot: 25
+    material: NETHER_STAR
+    items:
+      ability-slot-unlocker:
+        slot: 10
+        material: NETHERITE_SCRAP
+        custom-model-data: 4001
+        buy-price: 10000.0
+        sell-price: 5000.0
+        permission: pokeabilities.buy.slotunlocker
+        name: "<gold>Ability Slot Unlocker</gold>"
+        lore:
+          - "<gray>Unlocks an additional ability slot</gray>"
+          - ""
+          - "<green>Price: $10,000</green>"
+      cooldown-reset-token:
+        slot: 12
+        material: CLOCK
+        custom-model-data: 4002
+        buy-price: 2000.0
+        sell-price: 1000.0
+        permission: pokeabilities.buy.cooldownreset
+        name: "<aqua>Cooldown Reset Token</aqua>"
+        lore:
+          - "<gray>Resets all ability cooldowns</gray>"
+          - ""
+          - "<green>Price: $2,000</green>"
+      rarity-upgrade-token:
+        slot: 14
+        material: EXPERIENCE_BOTTLE
+        custom-model-data: 4003
+        buy-price: 15000.0
+        sell-price: 7500.0
+        permission: pokeabilities.buy.rarityupgrade
+        name: "<gradient:#FF6B35:#FFD700>Rarity Upgrade Token</gradient>"
+        lore:
+          - "<gray>Upgrades an ability's rarity</gray>"
+          - ""
+          - "<green>Price: $15,000</green>"

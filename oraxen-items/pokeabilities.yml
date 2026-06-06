@@ -1,0 +1,151 @@
+pokeabilities_switcher:
+  material: ENDER_PEARL
+  displayname: "<gradient:#FF6B6B:#FFD93D>Switcher</gradient>"
+  custom_model_data: 1001
+  lore:
+    - "<gray>Swap positions with your target</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_webtrap:
+  material: COBWEB
+  displayname: "<gradient:#6BCB77:#4D96FF>Web Trap</gradient>"
+  custom_model_data: 1002
+  lore:
+    - "<gray>Trap enemies in a web</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_timemachine:
+  material: CLOCK
+  displayname: "<gradient:#FFE66D:#FF6B6B>Time Machine</gradient>"
+  custom_model_data: 1003
+  lore:
+    - "<gray>Teleport to your previous location</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_trapper:
+  material: TRIPWIRE_HOOK
+  displayname: "<gradient:#A66CFF:#6BCB77>Trapper</gradient>"
+  custom_model_data: 1004
+  lore:
+    - "<gray>Traps an enemy in a cage</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_antibuild:
+  material: BARRIER
+  displayname: "<gradient:#FF4757:#2ED573>Anti Build</gradient>"
+  custom_model_data: 1005
+  lore:
+    - "<gray>Prevents enemy from building</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_freeze:
+  material: ICE
+  displayname: "<gradient:#74B9FF:#A29BFE>Freeze</gradient>"
+  custom_model_data: 1006
+  lore:
+    - "<gray>Freeze an enemy in place</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_rocket:
+  material: FIREWORK_ROCKET
+  displayname: "<gradient:#FF9F43:#EE5A24>Rocket</gradient>"
+  custom_model_data: 1007
+  lore:
+    - "<gray>Launch yourself into the air</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_explosiveegg:
+  material: EGG
+  displayname: "<gradient:#FF6348:#FACF5A>Explosive Egg</gradient>"
+  custom_model_data: 1008
+  lore:
+    - "<gray>Throw an explosive egg</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_poisonbomb:
+  material: LIME_DYE
+  displayname: "<gradient:#2ED573:#7BED9F>Poison Bomb</gradient>"
+  custom_model_data: 1009
+  lore:
+    - "<gray>Poison enemies in an area</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_lightningstrike:
+  material: BLAZE_ROD
+  displayname: "<gradient:#FFD700:#FFA502>Lightning Strike</gradient>"
+  custom_model_data: 1010
+  lore:
+    - "<gray>Call lightning on your target</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_blackhole:
+  material: NETHER_STAR
+  displayname: "<gradient:#2F3640:#D980FA>Black Hole</gradient>"
+  custom_model_data: 1011
+  lore:
+    - "<gray>Pull enemies toward a point</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_dash:
+  material: FEATHER
+  displayname: "<gradient:#7BED9F:#74B9FF>Dash</gradient>"
+  custom_model_data: 1012
+  lore:
+    - "<gray>Dash forward quickly</gray>"
+    - "<dark_gray>Shift + Right-click to use</dark_gray>"
+
+pokeabilities_teleportwand:
+  material: BLAZE_ROD
+  displayname: "<gradient:#9B59B6:#8E44AD>Teleport Wand</gradient>"
+  custom_model_data: 1013
+  lore:
+    - "<gray>Teleport to where you're looking</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_pokeball:
+  material: SNOWBALL
+  displayname: "<gradient:#FF4757:#FF6B6B>Pokeball</gradient>"
+  custom_model_data: 1014
+  lore:
+    - "<gray>Capture enemies temporarily</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_pikachushock:
+  material: YELLOW_DYE
+  displayname: "<gradient:#FFD700:#FFA502>Pikachu Shock</gradient>"
+  custom_model_data: 1015
+  lore:
+    - "<gray>Shock enemies with lightning</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_charizardflame:
+  material: BLAZE_POWDER
+  displayname: "<gradient:#FF4500:#FF6348>Charizard Flame</gradient>"
+  custom_model_data: 1016
+  lore:
+    - "<gray>Breathe fire at your enemies</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_gengarcurse:
+  material: PURPLE_DYE
+  displayname: "<gradient:#8E44AD:#9B59B6>Gengar Curse</gradient>"
+  custom_model_data: 1017
+  lore:
+    - "<gray>Curse enemies with debuffs</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"
+
+pokeabilities_mewteleport:
+  material: MAGENTA_DYE
+  displayname: "<gradient:#FF9FF3:#F368E0>Mew Teleport</gradient>"
+  custom_model_data: 1019
+  lore:
+    - "<gray>Randomly teleport nearby</gray>"
+    - "<dark_gray>Shift + Right-click to use</dark_gray>"
+
+pokeabilities_lucarioaura:
+  material: LIGHT_BLUE_DYE
+  displayname: "<gradient:#74B9FF:#48DBFB>Lucario Aura</gradient>"
+  custom_model_data: 1018
+  lore:
+    - "<gray>Empower yourself with aura</gray>"
+    - "<dark_gray>Right-click to use</dark_gray>"

@@ -1,0 +1,92 @@
+name: PokeAbilities
+version: '${version}'
+main: com.pokebox.pokeabilities.PokeAbilities
+api-version: '1.18'
+author: PokeBox Development Team
+description: Premium abilities system for BoxPvP
+
+api:
+  - 1.18
+  - 1.19
+  - 1.20
+  - 1.21
+
+libraries:
+  - com.zaxxer:HikariCP:5.1.0
+  - org.xerial:sqlite-jdbc:3.46.0.0
+  - com.mysql:mysql-connector-j:9.0.0
+
+commands:
+  pokeabilities:
+    description: Main PokeAbilities command
+    aliases: [pa]
+    usage: /<command> <subcommand> [args]
+
+softdepend:
+  - PlaceholderAPI
+  - Vault
+  - WorldGuard
+  - Oraxen
+  - FancyHolograms
+  - FancyNPCs
+  - ProtocolLib
+  - LuckPerms
+
+permissions:
+  pokeabilities.admin:
+    description: Access to all admin commands
+    default: op
+  pokeabilities.use.*:
+    description: Use any ability
+    default: true
+  pokeabilities.command.*:
+    description: All commands
+    default: op
+  pokeabilities.command.give:
+    description: Give abilities to players
+    default: op
+  pokeabilities.command.remove:
+    description: Remove abilities from players
+    default: op
+  pokeabilities.command.clear:
+    description: Clear player abilities
+    default: op
+  pokeabilities.command.reload:
+    description: Reload configuration
+    default: op
+  pokeabilities.command.list:
+    description: List all abilities
+    default: op
+  pokeabilities.command.info:
+    description: View ability info
+    default: op
+  pokeabilities.command.create:
+    description: Create new abilities
+    default: op
+  pokeabilities.command.delete:
+    description: Delete abilities
+    default: op
+  pokeabilities.cooldown.*:
+    description: Manage cooldowns
+    default: op
+  pokeabilities.cooldown.bypass:
+    description: Bypass cooldowns
+    default: false
+  pokeabilities.stats.*:
+    description: View any player statistics
+    default: op
+  pokeabilities.stats.self:
+    description: View own statistics
+    default: true
+  pokeabilities.menu:
+    description: Open ability menu
+    default: true
+  pokeabilities.adminmenu:
+    description: Open admin menu
+    default: op
+  pokeabilities.shop:
+    description: Open ability shop
+    default: true
+  pokeabilities.crate.*:
+    description: Access all crate features
+    default: op

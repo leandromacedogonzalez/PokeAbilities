@@ -1,0 +1,77 @@
+# PokeAbilities Configuration
+# Main configuration file
+
+database:
+  type: SQLITE
+  mysql:
+    host: localhost
+    port: 3306
+    database: pokeabilities
+    username: root
+    password: password
+    use-ssl: false
+    pool-settings:
+      max-pool-size: 10
+      min-idle: 2
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+  sqlite:
+    file: data/database.db
+
+general:
+  ability-slots: 6
+  max-abilities-per-player: 18
+  default-ability-on-join: none
+  allow-override-slots: false
+  give-abilities-on-first-join: false
+  first-join-abilities:
+    - Switcher
+    - Dash
+
+cooldown:
+  global-cooldown-modifier: 1.0
+  save-on-quit: true
+  notify-on-join: true
+  display-action-bar: true
+
+hologram:
+  enabled: true
+  height: 2.5
+  lines:
+    - "<gradient:#FF6B35:#FFD700>PokeAbilities</gradient>"
+    - "<gray>Ability: <ability></gray>"
+    - "<gray>Cooldown: <cooldown></gray>"
+
+economy:
+  enabled: false
+  currency-name: "$"
+  buy-price: 1000.0
+  sell-price: 500.0
+  give-reward-on-first-join: false
+  first-join-reward: 100.0
+
+animation:
+  enabled: true
+  title-fade-in: 10
+  title-stay: 40
+  title-fade-out: 10
+
+particle:
+  enabled: true
+  max-particles-per-ability: 50
+  render-distance: 32
+  async-spawn: true
+
+sound:
+  enabled: true
+  master-volume: 1.0
+
+worldguard:
+  enable-protection-check: true
+  blocked-region-flag: pokeabilities-deny
+  prevent-in-pvp-region: false
+
+async:
+  async-save-interval: 200
+  use-main-thread-for-events: true

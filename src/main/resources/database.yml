@@ -1,0 +1,31 @@
+# PokeAbilities Database Configuration
+# Configure database connection settings
+
+type: SQLITE
+
+mysql:
+  host: localhost
+  port: 3306
+  database: pokeabilities
+  username: root
+  password: password
+  use-ssl: false
+  pool-settings:
+    max-pool-size: 10
+    min-idle: 2
+    connection-timeout: 30000
+    idle-timeout: 600000
+    max-lifetime: 1800000
+
+sqlite:
+  file: data/database.db
+
+settings:
+  async-save-interval: 200
+  save-on-disable: true
+  cache-enabled: true
+  cache-max-size: 1000
+  cache-expire-minutes: 30
+  table-prefix: "pa_"
+  use-hikari: true
+  debug: false

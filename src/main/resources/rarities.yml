@@ -1,0 +1,101 @@
+# PokeAbilities Rarity Configuration
+# Defines rarity tiers for abilities
+
+rarities:
+  COMMON:
+    display-name: "<gray>Common</gray>"
+    color: "#AAAAAA"
+    glow: false
+    material: WHITE_DYE
+    custom-model-data: 5001
+    sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.5
+      pitch: 1.0
+    chance: 35.0
+    cooldown-modifier: 1.0
+    lore-prefix: "<gray>"
+
+  UNCOMMON:
+    display-name: "<green>Uncommon</green>"
+    color: "#55FF55"
+    glow: false
+    material: LIME_DYE
+    custom-model-data: 5002
+    sound:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.6
+      pitch: 1.2
+    chance: 25.0
+    cooldown-modifier: 0.95
+    lore-prefix: "<green>"
+
+  RARE:
+    display-name: "<aqua>Rare</aqua>"
+    color: "#55FFFF"
+    glow: true
+    material: LIGHT_BLUE_DYE
+    custom-model-data: 5003
+    sound:
+      sound: ENTITY_PLAYER_LEVELUP
+      volume: 0.7
+      pitch: 1.2
+    chance: 18.0
+    cooldown-modifier: 0.9
+    lore-prefix: "<aqua>"
+
+  EPIC:
+    display-name: "<dark_purple>Epic</dark_purple>"
+    color: "#AA00AA"
+    glow: true
+    material: PURPLE_DYE
+    custom-model-data: 5004
+    sound:
+      sound: ENTITY_WITHER_SPAWN
+      volume: 0.8
+      pitch: 1.0
+    chance: 12.0
+    cooldown-modifier: 0.85
+    lore-prefix: "<dark_purple>"
+
+  LEGENDARY:
+    display-name: "<gold>Legendary</gold>"
+    color: "#FFAA00"
+    glow: true
+    material: ORANGE_DYE
+    custom-model-data: 5005
+    sound:
+      sound: ENTITY_LIGHTNING_BOLT_THUNDER
+      volume: 1.0
+      pitch: 0.8
+    chance: 7.0
+    cooldown-modifier: 0.8
+    lore-prefix: "<gold>"
+
+  MYTHIC:
+    display-name: "<gradient:#FF6B35:#FFD700>Mythic</gradient>"
+    color: "#FF6B35"
+    glow: true
+    material: YELLOW_DYE
+    custom-model-data: 5006
+    sound:
+      sound: ENTITY_LIGHTNING_BOLT_THUNDER
+      volume: 1.5
+      pitch: 0.6
+    chance: 2.5
+    cooldown-modifier: 0.7
+    lore-prefix: "<gradient:#FF6B35:#FFD700>"
+
+  POKEMON:
+    display-name: "<gradient:#AA00FF:#FF00FF>Pokemon</gradient>"
+    color: "#AA00FF"
+    glow: true
+    material: MAGENTA_DYE
+    custom-model-data: 5007
+    sound:
+      sound: ENTITY_PLAYER_LEVELUP
+      volume: 1.2
+      pitch: 1.5
+    chance: 0.5
+    cooldown-modifier: 0.6
+    lore-prefix: "<gradient:#AA00FF:#FF00FF>"

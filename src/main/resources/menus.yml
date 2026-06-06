@@ -1,0 +1,541 @@
+# PokeAbilities Menu Configuration
+# GUI layout and item configurations
+
+main-menu:
+  title: "<gradient:#FF6B35:#FFD700>PokeAbilities</gradient>"
+  size: 27
+  fill-glass:
+    enabled: true
+    material: BLACK_STAINED_GLASS_PANE
+    custom-model-data: 0
+    name: " "
+  items:
+    abilities:
+      slot: 11
+      material: ENDER_CHEST
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gradient:#FF6B35:#FFD700>Your Abilities</gradient>"
+      lore:
+        - "<gray>View and manage your abilities</gray>"
+        - ""
+        - "<gray>Click to open</gray>"
+      action: OPEN_MENU
+      action-target: abilities-menu
+    cooldowns:
+      slot: 12
+      material: CLOCK
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gradient:#00AAFF:#0055FF>Cooldowns</gradient>"
+      lore:
+        - "<gray>View your ability cooldowns</gray>"
+        - ""
+        - "<gray>Click to open</gray>"
+      action: OPEN_MENU
+      action-target: cooldowns-menu
+    stats:
+      slot: 13
+      material: PLAYER_HEAD
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gradient:#AA00FF:#FF00FF>Your Stats</gradient>"
+      lore:
+        - "<gray>View your ability statistics</gray>"
+        - ""
+        - "<gray>Click to open</gray>"
+      action: OPEN_MENU
+      action-target: stats-menu
+    shop:
+      slot: 14
+      material: EMERALD
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gradient:#FFD700:#FFAA00>Ability Shop</gradient>"
+      lore:
+        - "<gray>Buy and sell abilities</gray>"
+        - ""
+        - "<gray>Click to open</gray>"
+      action: OPEN_MENU
+      action-target: shop-menu
+    crates:
+      slot: 15
+      material: TRIPWIRE_HOOK
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gradient:#FF6B35:#FFD700>Crates</gradient>"
+      lore:
+        - "<gray>Open crates for rare abilities</gray>"
+        - ""
+        - "<gray>Click to open</gray>"
+      action: OPEN_MENU
+      action-target: crate-menu
+
+admin-menu:
+  title: "<gradient:#FF0000:#FF4444>Admin Panel</gradient>"
+  size: 27
+  fill-glass:
+    enabled: true
+    material: RED_STAINED_GLASS_PANE
+    custom-model-data: 0
+    name: " "
+  items:
+    give-ability:
+      slot: 10
+      material: WRITABLE_BOOK
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<red>Give Ability</red>"
+      lore:
+        - "<gray>Give an ability to a player</gray>"
+        - ""
+        - "<gray>Usage: /pa give <player> <ability></gray>"
+      action: COMMAND
+      action-target: "pa give <player> <ability>"
+    remove-ability:
+      slot: 11
+      material: BOOK
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<red>Remove Ability</red>"
+      lore:
+        - "<gray>Remove an ability from a player</gray>"
+        - ""
+        - "<gray>Usage: /pa remove <player> <ability></gray>"
+      action: COMMAND
+      action-target: "pa remove <player> <ability>"
+    clear-abilities:
+      slot: 12
+      material: BARRIER
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<red>Clear Abilities</red>"
+      lore:
+        - "<gray>Clear all abilities from a player</gray>"
+        - ""
+        - "<gray>Usage: /pa clear <player></gray>"
+      action: COMMAND
+      action-target: "pa clear <player>"
+    reload-config:
+      slot: 14
+      material: COMPARATOR
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<green>Reload Config</green>"
+      lore:
+        - "<gray>Reload all configuration files</gray>"
+        - ""
+        - "<gray>Click to reload</gray>"
+      action: COMMAND
+      action-target: "pa reload"
+    toggle-maintenance:
+      slot: 15
+      material: REDSTONE_BLOCK
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gold>Toggle Maintenance</gold>"
+      lore:
+        - "<gray>Toggle maintenance mode</gray>"
+        - ""
+        - "<gray>Click to toggle</gray>"
+      action: COMMAND
+      action-target: "pa maintenance"
+    clear-cooldowns:
+      slot: 16
+      material: COMMAND_BLOCK
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<aqua>Clear Cooldowns</aqua>"
+      lore:
+        - "<gray>Clear all cooldowns globally</gray>"
+        - ""
+        - "<gray>Click to clear</gray>"
+      action: COMMAND
+      action-target: "pa cooldowns clear all"
+
+abilities-menu:
+  title: "<gradient:#FF6B35:#FFD700>Your Abilities</gradient>"
+  size: 54
+  fill-glass:
+    enabled: true
+    material: GRAY_STAINED_GLASS_PANE
+    custom-model-data: 0
+    name: " "
+  ability-slots:
+    start: 10
+    end: 44
+    row-fill: true
+  items:
+    page-info:
+      slot: 48
+      material: PAPER
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gray>Page <page> of <max></gray>"
+      lore: []
+      action: NONE
+    previous-page:
+      slot: 47
+      material: ARROW
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<yellow>◀ Previous Page</yellow>"
+      lore:
+        - "<gray>Go to the previous page</gray>"
+      action: PREVIOUS_PAGE
+    next-page:
+      slot: 51
+      material: ARROW
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<yellow>Next Page ▶</yellow>"
+      lore:
+        - "<gray>Go to the next page</gray>"
+      action: NEXT_PAGE
+    close:
+      slot: 53
+      material: OAK_DOOR
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<red>✕ Close</red>"
+      lore:
+        - "<gray>Close the menu</gray>"
+      action: CLOSE
+    back:
+      slot: 45
+      material: BARRIER
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gray>← Back</gray>"
+      lore:
+        - "<gray>Return to main menu</gray>"
+      action: OPEN_MENU
+      action-target: main-menu
+
+cooldowns-menu:
+  title: "<gradient:#00AAFF:#0055FF>Cooldowns</gradient>"
+  size: 54
+  fill-glass:
+    enabled: true
+    material: BLUE_STAINED_GLASS_PANE
+    custom-model-data: 0
+    name: " "
+  cooldown-slots:
+    start: 10
+    end: 44
+    row-fill: true
+  items:
+    page-info:
+      slot: 48
+      material: PAPER
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gray>Page <page> of <max></gray>"
+      lore: []
+      action: NONE
+    previous-page:
+      slot: 47
+      material: ARROW
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<yellow>◀ Previous Page</yellow>"
+      lore:
+        - "<gray>Go to the previous page</gray>"
+      action: PREVIOUS_PAGE
+    next-page:
+      slot: 51
+      material: ARROW
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<yellow>Next Page ▶</yellow>"
+      lore:
+        - "<gray>Go to the next page</gray>"
+      action: NEXT_PAGE
+    close:
+      slot: 53
+      material: OAK_DOOR
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<red>✕ Close</red>"
+      lore:
+        - "<gray>Close the menu</gray>"
+      action: CLOSE
+    back:
+      slot: 45
+      material: BARRIER
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gray>← Back</gray>"
+      lore:
+        - "<gray>Return to main menu</gray>"
+      action: OPEN_MENU
+      action-target: main-menu
+
+stats-menu:
+  title: "<gradient:#AA00FF:#FF00FF>Player Stats</gradient>"
+  size: 27
+  fill-glass:
+    enabled: true
+    material: PURPLE_STAINED_GLASS_PANE
+    custom-model-data: 0
+    name: " "
+  items:
+    abilities-owned:
+      slot: 10
+      material: ENDER_CHEST
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gradient:#FF6B35:#FFD700>Abilities Owned</gradient>"
+      lore:
+        - "<gray>You own <count> abilities</gray>"
+      action: NONE
+    total-uses:
+      slot: 11
+      material: DIAMOND_SWORD
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gold>Total Uses</gold>"
+      lore:
+        - "<gray>You have used abilities <count> times</gray>"
+      action: NONE
+    total-kills:
+      slot: 12
+      material: SKELETON_SKULL
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<red>Total Kills</red>"
+      lore:
+        - "<gray>You have <count> kills</gray>"
+      action: NONE
+    total-deaths:
+      slot: 13
+      material: TNT
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<dark_red>Total Deaths</dark_red>"
+      lore:
+        - "<gray>You have died <count> times</gray>"
+      action: NONE
+    longest-killstreak:
+      slot: 14
+      material: DIAMOND
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<aqua>Longest Killstreak</aqua>"
+      lore:
+        - "<gray>Your longest killstreak: <count></gray>"
+      action: NONE
+    crates-opened:
+      slot: 15
+      material: CHEST
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gold>Crates Opened</gold>"
+      lore:
+        - "<gray>You have opened <count> crates</gray>"
+      action: NONE
+    close:
+      slot: 22
+      material: OAK_DOOR
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<red>✕ Close</red>"
+      lore:
+        - "<gray>Close the menu</gray>"
+      action: CLOSE
+    back:
+      slot: 18
+      material: BARRIER
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gray>← Back</gray>"
+      lore:
+        - "<gray>Return to main menu</gray>"
+      action: OPEN_MENU
+      action-target: main-menu
+
+shop-menu:
+  title: "<gradient:#FFD700:#FFAA00>Ability Shop</gradient>"
+  size: 54
+  fill-glass:
+    enabled: true
+    material: YELLOW_STAINED_GLASS_PANE
+    custom-model-data: 0
+    name: " "
+  categories:
+    abilities:
+      slot: 19
+      material: ENDER_CHEST
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gradient:#FF6B35:#FFD700>Abilities</gradient>"
+      lore:
+        - "<gray>Browse purchasable abilities</gray>"
+        - "<gray>Click to browse</gray>"
+      action: OPEN_CATEGORY
+      action-target: abilities
+    crates:
+      slot: 22
+      material: TRIPWIRE_HOOK
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gradient:#FF6B35:#FFD700>Crates</gradient>"
+      lore:
+        - "<gray>Browse available crates</gray>"
+        - ""
+        - "<gray>Click to browse</gray>"
+      action: OPEN_CATEGORY
+      action-target: crates
+    special:
+      slot: 25
+      material: NETHER_STAR
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gradient:#AA00FF:#FF00FF>Special Items</gradient>"
+      lore:
+        - "<gray>Browse special items</gray>"
+        - ""
+        - "<gray>Click to browse</gray>"
+      action: OPEN_CATEGORY
+      action-target: special
+  items:
+    close:
+      slot: 53
+      material: OAK_DOOR
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<red>✕ Close</red>"
+      lore:
+        - "<gray>Close the menu</gray>"
+      action: CLOSE
+    back:
+      slot: 45
+      material: BARRIER
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gray>← Back</gray>"
+      lore:
+        - "<gray>Return to main menu</gray>"
+      action: OPEN_MENU
+      action-target: main-menu
+
+crate-menu:
+  title: "<gradient:#FF6B35:#FFD700>Crates</gradient>"
+  size: 27
+  fill-glass:
+    enabled: true
+    material: ORANGE_STAINED_GLASS_PANE
+    custom-model-data: 0
+    name: " "
+  items:
+    common-crate:
+      slot: 10
+      material: CHEST
+      custom-model-data: 2001
+      amount: 1
+      glow: false
+      name: "<gray>Common Crate</gray>"
+      lore:
+        - "<gray>A basic crate with common items</gray>"
+        - ""
+        - "<gold>Price: $500</gold>"
+        - "<gray>Click to purchase</gray>"
+      action: BUY_CRATE
+      action-target: common
+    rare-crate:
+      slot: 12
+      material: CHEST
+      custom-model-data: 2002
+      amount: 1
+      glow: false
+      name: "<blue>Rare Crate</blue>"
+      lore:
+        - "<gray>A rare crate with uncommon items</gray>"
+        - ""
+        - "<gold>Price: $1500</gold>"
+        - "<gray>Click to purchase</gray>"
+      action: BUY_CRATE
+      action-target: rare
+    epic-crate:
+      slot: 14
+      material: CHEST
+      custom-model-data: 2003
+      amount: 1
+      glow: true
+      name: "<dark_purple>Epic Crate</dark_purple>"
+      lore:
+        - "<gray>An epic crate with rare items</gray>"
+        - ""
+        - "<gold>Price: $5000</gold>"
+        - "<gray>Click to purchase</gray>"
+      action: BUY_CRATE
+      action-target: epic
+    legendary-crate:
+      slot: 16
+      material: ENDER_CHEST
+      custom-model-data: 2004
+      amount: 1
+      glow: true
+      name: "<gold>Legendary Crate</gold>"
+      lore:
+        - "<gray>A legendary crate with epic items</gray>"
+        - ""
+        - "<gold>Price: $15000</gold>"
+        - "<gray>Click to purchase</gray>"
+      action: BUY_CRATE
+      action-target: legendary
+    close:
+      slot: 22
+      material: OAK_DOOR
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<red>✕ Close</red>"
+      lore:
+        - "<gray>Close the menu</gray>"
+      action: CLOSE
+    back:
+      slot: 18
+      material: BARRIER
+      custom-model-data: 0
+      amount: 1
+      glow: false
+      name: "<gray>← Back</gray>"
+      lore:
+        - "<gray>Return to main menu</gray>"
+      action: OPEN_MENU
+      action-target: main-menu
